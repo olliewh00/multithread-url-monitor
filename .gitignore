@@ -1,0 +1,14 @@
+# --- Python & Environment Junk ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# --- Docker & System ---
+.dockerignore
+.DS_Store
+Thumbs.db
